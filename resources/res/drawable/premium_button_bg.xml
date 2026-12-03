@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ripple xmlns:android="http://schemas.android.com/apk/res/android" android:color="@color/colorRippleOnDark">
+    <item>
+        <layer-list>
+            <item>
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:startColor="@color/colorPrimaryDark"
+                        android:endColor="@color/colorViolet"
+                        android:angle="0"
+                        android:centerColor="@color/colorPrimary"/>
+                    <corners android:radius="14dp"/>
+                </shape>
+            </item>
+            <item>
+                <shape android:shape="rectangle">
+                    <gradient
+                        android:startColor="#26ffffff"
+                        android:endColor="#00ffffff"
+                        android:angle="270"
+                        android:centerColor="#00ffffff"/>
+                    <stroke
+                        android:width="1dp"
+                        android:color="#33ffffff"/>
+                    <corners android:radius="14dp"/>
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</ripple>

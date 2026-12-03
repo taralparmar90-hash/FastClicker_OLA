@@ -1,0 +1,10 @@
+package x;
+
+import java.util.Collections;
+import java.util.Map;
+import java.util.WeakHashMap;
+
+/* JADX INFO: loaded from: classes.dex */
+public abstract class ko0 {
+    public static final Map a = Collections.synchronizedMap(new WeakHashMap());
+}

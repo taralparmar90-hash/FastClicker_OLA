@@ -1,0 +1,29 @@
+package x;
+
+import android.content.res.Configuration;
+import android.os.LocaleList;
+
+/* JADX INFO: loaded from: classes.dex */
+public abstract class l4 {
+    public static void a(Configuration configuration, Configuration configuration2, Configuration configuration3) {
+        LocaleList locales = configuration.getLocales();
+        LocaleList locales2 = configuration2.getLocales();
+        if (locales.equals(locales2)) {
+            return;
+        }
+        configuration3.setLocales(locales2);
+        configuration3.locale = configuration2.locale;
+    }
+
+    public static su b(Configuration configuration) {
+        return su.a(configuration.getLocales().toLanguageTags());
+    }
+
+    public static void c(su suVar) {
+        LocaleList.setDefault(LocaleList.forLanguageTags(((uu) suVar.a).a.toLanguageTags()));
+    }
+
+    public static void d(Configuration configuration, su suVar) {
+        configuration.setLocales(LocaleList.forLanguageTags(((uu) suVar.a).a.toLanguageTags()));
+    }
+}
